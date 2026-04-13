@@ -1,0 +1,160 @@
+
+.typeBodyApp{
+  background: linear-gradient(to bottom right, #000000, #020617, #0d0a15f3);
+}
+
+.cart-icon {
+  color: rgb(2, 255, 192);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+  cursor: pointer;
+}
+
+.cart-icon:hover{
+  color: rgb(2, 44, 255);
+  transform: translateY(1.3);
+  
+
+}
+
+.nameApp{
+  display: inline-block;
+  background: linear-gradient(to right, #a2fdf9, #6c73fa, #a2fdf9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-size: 3rem;
+  transition: all 0.9s ease-in-out;
+  cursor: pointer;
+}
+
+.nameApp:hover{
+  filter: drop-shadow(1px 20px 4px rgb(72, 1, 159));
+}
+
+.top-bar-bg{
+  background: linear-gradient(to right, #010909c7, #010225, #0a0016);
+  border-radius: 0% 0% 100% 100%;
+  padding: 30px;
+  border: solid 1px rgb(168, 255, 251);
+  transition: transform 2s ease-in-out, background 3.2s ease;
+  animation: neonColorPulse 4s ease-in-out infinite;
+}
+
+.top-bar-bg:hover{
+  background: linear-gradient(to right, #012222c7, #0f011b, #020016);
+  border-radius: 0% 0% 100% 100%;
+  padding: 30px;
+  border: solid 1px rgb(177, 203, 245);
+  filter: drop-shadow(1px 20px 30px rgba(2, 77, 74, 0.873));
+  
+}
+
+@keyframes neonColorPulse {
+  0% { 
+    filter: drop-shadow(1px 20px 8px rgba(43, 0, 78, 0.826)); 
+  }
+  10% { 
+    filter: drop-shadow(1px 20px 8px rgba(48, 2, 175, 0.663)); 
+  }
+  20% { 
+    filter: drop-shadow(1px 20px 8px rgba(39, 2, 175, 0.663)); 
+  }
+  35% { 
+    filter: drop-shadow(1px 20px 8px rgba(2, 103, 175, 0.663)); 
+  }
+  50% { 
+    filter: drop-shadow(1px 20px 15px rgba(6, 255, 247, 0.8)); 
+  }
+  70% { 
+    filter: drop-shadow(1px 20px 15px rgba(7, 118, 114, 0.757)); 
+  }
+  100% { 
+    filter: drop-shadow(1px 20px 4px rgba(43, 0, 78, 0.826)); 
+  }
+}
+
+.sidebar-name{
+  padding: 25px;
+  background: linear-gradient(to right, #012222c7, #0f011b, #020016);
+  border-radius:  34% 50% 50% 50%;
+  animation: neonColorPulse 4s ease-in-out infinite;
+  color: white;
+}
+
+/*  { Store, ShoppingBag, User, LogOut }  */
+
+.logOutIcon{
+  color: rgb(253, 130, 130);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+}
+
+.cartShopIcon{
+  color: rgb(0, 255, 179);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+}
+
+
+.mainShopIcon{
+  color: rgb(234, 255, 0);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+}
+
+.profileIcon{
+  color: rgb(108, 101, 250);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+}
+
+.bankDataIcon{
+  color: rgba(0, 255, 153, 0.605);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+  transform: transition 0.5s ease-in-out, color 1.2s ease;
+  cursor: pointer;
+}
+
+.bankDataIcon:hover{
+  color: rgb(0, 255, 153);
+  transform: translateX(1.3);
+}
+
+@keyframes cardAnimation {
+  0% { 
+    filter: drop-shadow(1px 1px 150px rgba(31, 1, 56, 0.308)); 
+  }
+  10% { 
+    filter: drop-shadow(1px 1px 150px rgba(18, 2, 63, 0.392)); 
+  }
+  20% { 
+    filter: drop-shadow(1px 1px 150px rgba(39, 2, 175, 0.101)); 
+  }
+  35% { 
+    filter: drop-shadow(1px 1px 150px rgba(2, 103, 175, 0.244)); 
+  }
+  50% { 
+    filter: drop-shadow(1px 1px 150px rgba(2, 175, 169, 0.525)); 
+  }
+  70% { 
+    filter: drop-shadow(1px 1px 150px rgba(25, 1, 44, 0.228)); 
+  }
+  100% { 
+    filter: drop-shadow(1px 1px 150px rgba(255, 17, 0, 0.253)); 
+  }
+}
+
+.card-bg-style{
+  background: linear-gradient(to bottom right, #01293a, #013b4e50, #12023d);
+  animation: cardAnimation 4s ease-in-out infinite;
+}
+
+
+.userConfig{
+  color: rgb(128, 2, 255);
+  transition: transform 0.5s ease-in-out, color 1.2s ease;
+  transform: transition 0.5s ease-in-out, color 1.2s ease;
+  cursor: pointer;
+}
+
+.userConfig:hover{
+  color: rgb(3, 50, 142);
+  transform: translateX(1.3);
+}
